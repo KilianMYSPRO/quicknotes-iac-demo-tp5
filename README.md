@@ -23,3 +23,4 @@ Endpoints :
 - `POST /api/notes` avec `{"content": "..."}` : ajoute une note
 
 Configuration (variables d'environnement) : `APP_ENV`, `APP_VERSION`, `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `APP_PORT`.
+# test
