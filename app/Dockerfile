@@ -1,11 +1,11 @@
 # ---------- Etape 1 : build (installe les dependances) ----------
-FROM python:3.12-slim AS build
+FROM python:3.15-slim AS build
 WORKDIR /build
 COPY requirements.txt .
 RUN pip install --no-cache-dir --prefix=/install -r requirements.txt
 
 # ---------- Etape 2 : runtime (image finale, plus petite) ----------
-FROM python:3.12-slim
+FROM python:3.15-slim
 # Jour 3 : l'image porte sa version (docker build --build-arg APP_VERSION=1.1.0 ...)
 ARG APP_VERSION=1.0.0
 LABEL org.opencontainers.image.title="quicknotes" \
